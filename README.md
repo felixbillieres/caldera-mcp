@@ -18,7 +18,7 @@ Fully async, typed, zero-config defaults. Works with any MCP-compatible client (
 ## Quick Start
 
 ```bash
-pip install caldera-mcp
+pip install git+https://github.com/felixbillieres/caldera-mcp.git
 ```
 
 Set your API key:
